@@ -1,0 +1,61 @@
+{
+  "id": "cv_001_6b09df",
+  "personal_info": {
+    "name": "Omar Jaradat",
+    "email": "omar.jaradat@gmail.com",
+    "phone": "+962 77 854 2679",
+    "location": "Aqaba, Jordan"
+  },
+  "education": [
+    {
+      "degree": "ME",
+      "field": "Computer Engineering",
+      "institution": "Middle East University",
+      "graduation_year": 2019
+    },
+    {
+      "degree": "B.E",
+      "field": "Computer Engineering",
+      "institution": "Applied Science Private University",
+      "graduation_year": 2024
+    }
+  ],
+  "experience": [
+    {
+      "title": "Python Developer",
+      "company": "Hikma Pharmaceuticals",
+      "duration": "1 year",
+      "level": "entry"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Python",
+      "C++",
+      "C"
+    ],
+    "frameworks": [
+      "Tensorflow",
+      "Numpy"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}

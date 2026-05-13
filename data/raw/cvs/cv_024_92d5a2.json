@@ -1,0 +1,57 @@
+{
+  "id": "cv_024_92d5a2",
+  "personal_info": {
+    "name": "Reem Jaradat",
+    "email": "reem.jaradat@gmail.com",
+    "phone": "+962 79 760 5915",
+    "location": "Mafraq, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BE",
+      "field": "Information Technology",
+      "institution": "Mutah University",
+      "graduation_year": 2023
+    }
+  ],
+  "experience": [
+    {
+      "title": "Java Developer",
+      "company": "Orange Jordan",
+      "duration": "1 year",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "C++",
+      "C",
+      "Java",
+      "DS"
+    ],
+    "frameworks": [
+      "Hibernate",
+      "JDBC",
+      "Java J2EE"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}

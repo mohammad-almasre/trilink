@@ -1,0 +1,46 @@
+{
+  "from_cache": false,
+  "job_id": "synthetic_business_finance_entry_001",
+  "results": [
+    {
+      "cv_id": "cv_044_759a12",
+      "name": "Khaled Ababneh",
+      "sector": "business_finance",
+      "seniority_level": "entry",
+      "score": 0.95,
+      "explanation": "Khaled holds a BSc in Banking & Finance and has 4 years of experience as a Banking Specialist. His exposure to SAP, coupled with strong analytical and detail-oriented skills, makes him an excellent fit for an Accountant role in a multinational company like Hikma."
+    },
+    {
+      "cv_id": "cv_047_66f20f",
+      "name": "Dalal Al-Rahahleh",
+      "sector": "business_finance",
+      "seniority_level": "junior",
+      "score": 0.92,
+      "explanation": "Dalal's BSc in Banking & Finance and 4 years as a Banking Specialist are highly relevant. Her explicit experience in \"audits/reconcilements\" directly matches the job's key responsibility of performing bank reconciliations, making her a strong candidate."
+    },
+    {
+      "cv_id": "cv_049_2a5937",
+      "name": "Hassan Al-Masri",
+      "sector": "business_finance",
+      "seniority_level": "entry",
+      "score": 0.88,
+      "explanation": "With a BSc in Banking & Finance and 2 years as a Banking Specialist, Hassan's skills in \"tax-return income calc,\" \"data entry,\" and \"audits\" are very pertinent to processing financial transactions and maintaining accurate records. His experience level aligns well with \"minimal experience.\""
+    },
+    {
+      "cv_id": "cv_043_955e58",
+      "name": "Yousef Shatnawi",
+      "sector": "business_finance",
+      "seniority_level": "entry",
+      "score": 0.85,
+      "explanation": "Yousef's location in Irbid is a significant advantage for this role. His strong skills in \"financial analysis & statements\" and \"budgeting\" are highly valuable for an accountant, demonstrating a solid understanding of core financial principles."
+    },
+    {
+      "cv_id": "cv_051_1e4e33",
+      "name": "Mahmoud Al-Omari",
+      "sector": "business_finance",
+      "seniority_level": "entry",
+      "score": 0.82,
+      "explanation": "Mahmoud has a BSc in Banking & Finance and 2 years of experience as a Banking Specialist. His skills, including \"cash handling\" and proficiency in MS Excel/Office, are directly applicable to the daily transaction processing and record-keeping duties of an entry-level accountant."
+    }
+  ]
+}

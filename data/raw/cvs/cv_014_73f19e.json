@@ -1,0 +1,62 @@
+{
+  "id": "cv_014_73f19e",
+  "personal_info": {
+    "name": "Sami Awamleh",
+    "email": "sami.awamleh@yahoo.com",
+    "phone": "+962 79 993 7932",
+    "location": "Zarqa, Jordan"
+  },
+  "education": [
+    {
+      "degree": "B.E.",
+      "field": "Electronics",
+      "institution": "Princess Sumaya University for Technology",
+      "graduation_year": 2021
+    }
+  ],
+  "experience": [
+    {
+      "title": "Python Developer/analyst",
+      "company": "Jordan Ahli Bank",
+      "duration": "1 year",
+      "level": "Unknown"
+    },
+    {
+      "title": "Python Developer/analyst",
+      "company": "Tamatem Games",
+      "duration": "1 year",
+      "level": "Unknown"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Python",
+      "C",
+      "C++",
+      "Java",
+      "HTML"
+    ],
+    "frameworks": [
+      "Django"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "intermediate"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "junior",
+  "source": "hehhe89_adapted"
+}

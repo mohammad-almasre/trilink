@@ -1,0 +1,57 @@
+{
+  "id": "cv_054_73eea5",
+  "personal_info": {
+    "name": "Layla Nsour",
+    "email": "layla.nsour@yahoo.com",
+    "phone": "+962 77 950 2419",
+    "location": "Salt, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Hashemite University",
+      "graduation_year": 2023
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Mawdoo3",
+      "duration": "4 years",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "Operations & risk mgmt",
+      "compliance documentation",
+      "client relations",
+      "business analysis"
+    ],
+    "soft_skills": [
+      "MS Office",
+      "Oracle",
+      "Peachtree",
+      "Solomon. Managed 25 staff; produced executive-level mortgage reports; handled 300+ escalated cases weekly; improved accuracy and customer satisfaction."
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "junior",
+  "source": "careercorpus_adapted"
+}

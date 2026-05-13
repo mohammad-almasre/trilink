@@ -1,0 +1,57 @@
+{
+  "id": "cv_044_759a12",
+  "personal_info": {
+    "name": "Khaled Ababneh",
+    "email": "khaled.ababneh@outlook.com",
+    "phone": "+962 77 165 7797",
+    "location": "Zarqa, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Al-Balqa Applied University",
+      "graduation_year": 2021
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Greater Amman Municipality",
+      "duration": "4 years",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "Microsoft Office (Excel/PowerPoint/Word/Access)",
+      "SAP",
+      "Minitab",
+      "Maple"
+    ],
+    "soft_skills": [
+      "Lingo",
+      "HTML; Six Sigma exposure; detail-oriented",
+      "analytical",
+      "troubleshooting/problem solving; strong communication"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "entry",
+  "source": "careercorpus_adapted"
+}

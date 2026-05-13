@@ -1,0 +1,46 @@
+{
+  "from_cache": false,
+  "job_id": "1936dd6ac697",
+  "results": [
+    {
+      "cv_id": "cv_037_5ad7ed",
+      "name": "Rana Al-Rahahleh",
+      "sector": "tech",
+      "seniority_level": "mid",
+      "score": 0.18,
+      "explanation": "As a Project Manager, Rana demonstrates experience in managing projects and meeting deadlines, which aligns with the job's requirement for project management. Her listed skills in communication and teamwork are also directly relevant to the collaborative nature of the role."
+    },
+    {
+      "cv_id": "cv_017_3ed4d7",
+      "name": "Nabil Awamleh",
+      "sector": "tech",
+      "seniority_level": "mid",
+      "score": 0.17,
+      "explanation": "Nabil's experience as a Project Manager indicates an ability to oversee tasks and ensure timely completion, a valuable transferable skill for managing design projects. He also possesses strong communication and teamwork skills, essential for collaborating with marketing and production teams."
+    },
+    {
+      "cv_id": "cv_004_7e2399",
+      "name": "Abeer Rawashdeh",
+      "sector": "business_finance",
+      "seniority_level": "mid",
+      "score": 0.16,
+      "explanation": "Abeer's background as an Operations Manager and Project Lead suggests experience in coordinating tasks and managing project timelines effectively. Her soft skills in communication and teamwork are directly applicable to the collaborative aspects of the graphic designer role."
+    },
+    {
+      "cv_id": "cv_032_f0fdd4",
+      "name": "Reem Qasem",
+      "sector": "business_finance",
+      "seniority_level": "mid",
+      "score": 0.15,
+      "explanation": "Reem's experience as an Operations Manager and Project Lead implies a capacity for project coordination and adherence to deadlines. Her listed communication and teamwork skills are also beneficial for collaborating within a design and production environment."
+    },
+    {
+      "cv_id": "cv_002_285e25",
+      "name": "Khaled Batayneh",
+      "sector": "business_finance",
+      "seniority_level": "mid",
+      "score": 0.14,
+      "explanation": "Khaled's experience as an Operations Manager and Project Lead indicates a foundation in managing operational tasks and leading projects, which can translate to handling design projects efficiently. He also possesses the required soft skills of communication and teamwork."
+    }
+  ]
+}

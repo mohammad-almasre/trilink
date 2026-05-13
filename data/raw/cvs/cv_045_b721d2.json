@@ -1,0 +1,56 @@
+{
+  "id": "cv_045_b721d2",
+  "personal_info": {
+    "name": "Khaled Nsour",
+    "email": "khaled.nsour@outlook.com",
+    "phone": "+962 79 120 7232",
+    "location": "Mafraq, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Mutah University",
+      "graduation_year": 2016
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Umniah",
+      "duration": "3 years",
+      "level": "entry"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "C/C++",
+      "Python",
+      "MATLAB",
+      "SQL"
+    ],
+    "soft_skills": [
+      "R",
+      "LUA",
+      "VBA; ML (supervised/unsupervised/DNN); forecasting & financial analysis; English/Chinese. Built VBA systems improving workflow (up to 20%); SQL research; image-processing pipeline (+30% speed)."
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "junior",
+  "source": "careercorpus_adapted"
+}

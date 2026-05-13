@@ -1,0 +1,59 @@
+{
+  "id": "cv_018_b485c1",
+  "personal_info": {
+    "name": "Layla Al-Tarawneh",
+    "email": "layla.altarawneh@gmail.com",
+    "phone": "+962 78 845 6559",
+    "location": "Irbid, Jordan"
+  },
+  "education": [
+    {
+      "degree": "Post Graduate Diploma",
+      "field": "Information Technology",
+      "institution": "Amman Arab University",
+      "graduation_year": 2019
+    },
+    {
+      "degree": "Bachelor of Engineering",
+      "field": "Electronics and Telecommunications",
+      "institution": "Princess Sumaya University for Technology",
+      "graduation_year": 2021
+    }
+  ],
+  "experience": [
+    {
+      "title": "Cloud Operations Architect (DevOps)",
+      "company": "Royal Jordanian",
+      "duration": "1 year",
+      "level": "Not Provided"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Python",
+      "Shell Scripting"
+    ],
+    "frameworks": [
+      "Not Provided"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "intermediate"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "mid",
+  "source": "hehhe89_adapted"
+}

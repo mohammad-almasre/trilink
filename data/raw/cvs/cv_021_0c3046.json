@@ -1,0 +1,60 @@
+{
+  "id": "cv_021_0c3046",
+  "personal_info": {
+    "name": "Hala Nsour",
+    "email": "hala.nsour@gmail.com",
+    "phone": "+962 77 403 4566",
+    "location": "Karak, Jordan"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Technology",
+      "field": "Information Technology",
+      "institution": "University of Jordan",
+      "graduation_year": 2018
+    },
+    {
+      "degree": "Diploma",
+      "field": "Engineering",
+      "institution": "Isra University",
+      "graduation_year": 2023
+    }
+  ],
+  "experience": [
+    {
+      "title": "Software Testing & Automation Engineer",
+      "company": "Hikma Pharmaceuticals",
+      "duration": "1 year",
+      "level": "mid"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Hikma Pharmaceuticals",
+      "duration": "1 year",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [],
+    "frameworks": [],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "intermediate"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}

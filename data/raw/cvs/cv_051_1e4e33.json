@@ -1,0 +1,54 @@
+{
+  "id": "cv_051_1e4e33",
+  "personal_info": {
+    "name": "Mahmoud Al-Omari",
+    "email": "mahmoud.alomari@yahoo.com",
+    "phone": "+962 77 692 1420",
+    "location": "Zarqa, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Hashemite University",
+      "graduation_year": 2022
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Tamatem Games",
+      "duration": "2 years",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "Branch leadership",
+      "sales coaching",
+      "customer experience",
+      "risk management"
+    ],
+    "soft_skills": [
+      "team development. Consistent quarterly goal achiever; promoted associates; selected to market leadership team."
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "entry",
+  "source": "careercorpus_adapted"
+}

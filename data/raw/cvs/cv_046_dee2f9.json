@@ -1,0 +1,54 @@
+{
+  "id": "cv_046_dee2f9",
+  "personal_info": {
+    "name": "Rana Batayneh",
+    "email": "rana.batayneh@gmail.com",
+    "phone": "+962 78 546 8956",
+    "location": "Karak, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "University of Jordan",
+      "graduation_year": 2022
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Capital Bank",
+      "duration": "4 years",
+      "level": "junior"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "Microsoft Excel/Word/Outlook; customer engagement; prospecting and sourcing small-business clients; risk/loss mitigation; cash handling; coaching/mentoring; bilingual English–Spanish (reading/writing); Notary Public. Recognized by Merchant Manager",
+      "Retail Small Business Credit Consultant",
+      "and Payroll Partner; nominee for “Searching for Stars.”"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Teamwork"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "entry",
+  "source": "careercorpus_adapted"
+}

@@ -1,0 +1,11 @@
+[server]
+# Disable the file-system watcher to prevent ModuleNotFoundError spam from
+# transformers' image-processing modules (torchvision not needed by this app).
+fileWatcherType = "none"
+
+[theme]
+base = "light"
+primaryColor = "#007A3D"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F8FA"
+textColor = "#111827"

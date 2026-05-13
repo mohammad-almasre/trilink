@@ -1,0 +1,60 @@
+{
+  "id": "cv_002_285e25",
+  "personal_info": {
+    "name": "Khaled Batayneh",
+    "email": "khaled.batayneh@outlook.com",
+    "phone": "+962 77 833 9928",
+    "location": "Amman, Jordan"
+  },
+  "education": [
+    {
+      "degree": "B.E",
+      "field": "Electronics",
+      "institution": "Al-Balqa Applied University",
+      "graduation_year": 2021
+    }
+  ],
+  "experience": [
+    {
+      "title": "Operations Manager",
+      "company": "Optimiza",
+      "duration": "1 year",
+      "level": "senior"
+    },
+    {
+      "title": "Project Lead",
+      "company": "Jo Academy",
+      "duration": "1 year",
+      "level": "mid-senior"
+    },
+    {
+      "title": "Project Engineer",
+      "company": "Arab Bank",
+      "duration": "1 year",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [],
+    "frameworks": [],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "mid",
+  "source": "hehhe89_adapted"
+}

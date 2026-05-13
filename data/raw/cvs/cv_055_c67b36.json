@@ -1,0 +1,55 @@
+{
+  "id": "cv_055_c67b36",
+  "personal_info": {
+    "name": "Lina Awamleh",
+    "email": "lina.awamleh@gmail.com",
+    "phone": "+962 78 317 6813",
+    "location": "Madaba, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Amman Arab University",
+      "graduation_year": 2020
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Capital Bank",
+      "duration": "3 years",
+      "level": "entry"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "Cash handling",
+      "Microsoft Word/Excel/PowerPoint/SPSS",
+      "customer service",
+      "problem-solving"
+    ],
+    "soft_skills": [
+      "and organization. CPR & Western Union certified. Strong communication and teamwork from athletic involvement (volleyball",
+      "track & field)."
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "junior",
+  "source": "careercorpus_adapted"
+}

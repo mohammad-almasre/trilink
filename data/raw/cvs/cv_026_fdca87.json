@@ -1,0 +1,73 @@
+{
+  "id": "cv_026_fdca87",
+  "personal_info": {
+    "name": "Dina Toukan",
+    "email": "dina.toukan@outlook.com",
+    "phone": "+962 79 406 2697",
+    "location": "Amman, Jordan"
+  },
+  "education": [
+    {
+      "degree": "MSc",
+      "field": "Computer Science",
+      "institution": "German Jordanian University",
+      "graduation_year": 2022
+    },
+    {
+      "degree": "BSc",
+      "field": "Computer Science",
+      "institution": "Jordan University of Science and Technology",
+      "graduation_year": 2019
+    }
+  ],
+  "experience": [
+    {
+      "title": "Python RESTful API Developer",
+      "company": "Greater Amman Municipality",
+      "duration": "1 year",
+      "level": "mid"
+    },
+    {
+      "title": "M3 Java Developer & Stream Serve Developer",
+      "company": "Bank al Etihad",
+      "duration": "1 year",
+      "level": "mid"
+    },
+    {
+      "title": "Senior AS/400 & Stream Serve Developer",
+      "company": "Arab Bank",
+      "duration": "1 year",
+      "level": "senior"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Python",
+      "Java",
+      "RPG/400"
+    ],
+    "frameworks": [
+      "Flask",
+      "Django"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "junior",
+  "source": "hehhe89_adapted"
+}

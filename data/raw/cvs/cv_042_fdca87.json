@@ -1,0 +1,57 @@
+{
+  "id": "cv_042_fdca87",
+  "personal_info": {
+    "name": "Dina Toukan",
+    "email": "dina.toukan@outlook.com",
+    "phone": "+962 78 262 8777",
+    "location": "Mafraq, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Mutah University",
+      "graduation_year": 2020
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Mawdoo3",
+      "duration": "3 years",
+      "level": "junior"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "Strong leadership",
+      "team management",
+      "and client relations abilities. Skilled in supervision",
+      "staff training"
+    ],
+    "soft_skills": [
+      "multitasking",
+      "and decision-making under pressure. Proficient in recruiting",
+      "sales growth strategies",
+      "performance planning"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "junior",
+  "source": "careercorpus_adapted"
+}

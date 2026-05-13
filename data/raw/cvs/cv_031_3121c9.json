@@ -1,0 +1,60 @@
+{
+  "id": "cv_031_3121c9",
+  "personal_info": {
+    "name": "Anas Nsour",
+    "email": "anas.nsour@gmail.com",
+    "phone": "+962 79 440 7745",
+    "location": "Amman, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BE",
+      "field": "Computer Science",
+      "institution": "Amman Arab University",
+      "graduation_year": 2021
+    },
+    {
+      "degree": "HSC",
+      "field": "",
+      "institution": "Hashemite University",
+      "graduation_year": 2020
+    }
+  ],
+  "experience": [
+    {
+      "title": "Business Analyst",
+      "company": "Zain Jordan",
+      "duration": "1 year",
+      "level": ""
+    },
+    {
+      "title": "Business Analyst",
+      "company": "Tamatem Games",
+      "duration": "1 year",
+      "level": ""
+    }
+  ],
+  "skills": {
+    "programming_languages": [],
+    "frameworks": [],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "junior",
+  "source": "hehhe89_adapted"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "cv_017_3ed4d7",
+  "personal_info": {
+    "name": "Nabil Awamleh",
+    "email": "nabil.awamleh@yahoo.com",
+    "phone": "+962 78 294 2545",
+    "location": "Aqaba, Jordan"
+  },
+  "education": [
+    {
+      "degree": "Bachelor",
+      "field": "Commerce",
+      "institution": "Jordan University of Science and Technology",
+      "graduation_year": 2024
+    }
+  ],
+  "experience": [
+    {
+      "title": "Project Manager",
+      "company": "Umniah",
+      "duration": "1 year",
+      "level": "manager"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Python",
+      "Visual Basic 6.0"
+    ],
+    "frameworks": [
+      "Selenium",
+      "RALLY / IBM TD Platform",
+      "SAFe - Agile Craft"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "mid",
+  "source": "hehhe89_adapted"
+}

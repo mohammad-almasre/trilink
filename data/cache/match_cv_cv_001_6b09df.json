@@ -1,0 +1,106 @@
+{
+  "from_cache": false,
+  "cv_id": "cv_001_6b09df",
+  "results": [
+    {
+      "job_id": "synthetic_tech_entry_015",
+      "title": "Junior Python Developer",
+      "company": "Orange Jordan",
+      "location": "Amman, Jordan",
+      "score": 0.95,
+      "explanation": "Omar is an excellent fit as a Junior Python Developer, possessing 1 year of direct experience in the role and strong Python skills. His Master's degree and additional skills like Tensorflow and Numpy are valuable assets for a tech-focused telecommunications company like Orange Jordan.",
+      "missing_skills": [
+        "SQL/Database management",
+        "Cloud platform experience (e.g., AWS, Azure)",
+        "API development (RESTful APIs)",
+        "Version control (Git)",
+        "Specific telecommunications protocols/systems"
+      ],
+      "recommendations": [
+        "Highlight Python projects and contributions on GitHub, especially those involving data processing or system integration.",
+        "Familiarize himself with common database technologies (e.g., PostgreSQL, MySQL) and SQL queries.",
+        "Research Orange Jordan's tech stack and recent projects to tailor his application."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_junior_017",
+      "title": "Junior Python Developer",
+      "company": "Estarta Solutions",
+      "location": "Amman, Jordan",
+      "score": 0.93,
+      "explanation": "This role is a direct match for Omar's experience and primary skill as a Python Developer. His 1 year of experience and Master's degree make him a strong candidate for a junior position at an IT outsourcing and software development company like Estarta Solutions.",
+      "missing_skills": [
+        "SQL/Database interaction",
+        "Web framework experience (e.g., Django, Flask)",
+        "Cloud services knowledge",
+        "Client-facing communication",
+        "Testing frameworks (e.g., Pytest, unittest)"
+      ],
+      "recommendations": [
+        "Showcase a portfolio of Python projects, including any web development or data processing applications.",
+        "Gain practical experience with a popular Python web framework like Django or Flask.",
+        "Prepare to discuss how his problem-solving and communication skills apply to client project environments."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_entry_031",
+      "title": "Fresh Graduate Software Engineer",
+      "company": "Mawdoo3",
+      "location": "Irbid, Jordan",
+      "score": 0.9,
+      "explanation": "Omar's Python, Tensorflow, and Numpy skills align perfectly with Mawdoo3's focus on AI and Arabic content technology. Although listed as 'Fresh Graduate,' his 1 year of Python Developer experience and ME degree make him a highly competitive entry-level software engineer for this specialized domain.",
+      "missing_skills": [
+        "Natural Language Processing (NLP) basics",
+        "Web development fundamentals",
+        "Database design and querying",
+        "Deployment tools (e.g., Docker)",
+        "Specific AI/ML deployment practices"
+      ],
+      "recommendations": [
+        "Emphasize his Tensorflow and Numpy experience, linking them to potential AI/ML applications in his cover letter.",
+        "Explore basic NLP concepts, especially those relevant to Arabic language processing.",
+        "Highlight any academic projects or personal initiatives related to AI/ML or data science."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_entry_010",
+      "title": "Fresh Graduate Software Engineer",
+      "company": "Tamatem Games",
+      "location": "Zarqa, Jordan",
+      "score": 0.88,
+      "explanation": "Omar's strong foundation in Python, C++, and C makes him a suitable candidate for a Software Engineer role at Tamatem Games. His 1 year of experience, despite the 'Fresh Graduate' label, positions him well for an entry-level position in the dynamic gaming industry.",
+      "missing_skills": [
+        "Game development frameworks (e.g., Unity, Unreal Engine)",
+        "Specific database technologies for gaming (e.g., NoSQL)",
+        "Cloud infrastructure for scalable applications",
+        "Performance optimization techniques",
+        "Version control (Git)"
+      ],
+      "recommendations": [
+        "Showcase any personal projects involving C++ or Python that demonstrate problem-solving or algorithmic thinking.",
+        "Research common technologies and challenges in mobile game development.",
+        "Be prepared to discuss how his teamwork and problem-solving skills apply to a fast-paced development environment."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_entry_022",
+      "title": "Junior Software Developer",
+      "company": "Umniah",
+      "location": "Amman, Jordan",
+      "score": 0.87,
+      "explanation": "Omar's Python skills and 1 year of development experience are well-suited for a Junior Software Developer role at Umniah. The mention of a 'Data & Analytics department' further aligns with his Tensorflow and Numpy expertise, making him a valuable asset.",
+      "missing_skills": [
+        "SQL and data warehousing concepts",
+        "Specific data visualization tools",
+        "Telecommunications domain knowledge",
+        "API integration experience",
+        "Big Data technologies (e.g., Spark, Hadoop)"
+      ],
+      "recommendations": [
+        "Highlight any projects where he used Python for data processing or analysis.",
+        "Demonstrate proficiency in SQL for data manipulation and querying.",
+        "Research Umniah's digital services and how data analytics contributes to their operations."
+      ]
+    }
+  ]
+}

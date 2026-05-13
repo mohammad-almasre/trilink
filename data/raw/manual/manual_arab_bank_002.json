@@ -1,0 +1,16 @@
+{
+  "id": "manual_arab_bank_002",
+  "source": "manual_collection",
+  "url": "",
+  "title": "DLP (Data Loss Prevention) Analyst",
+  "company": "Arab Bank",
+  "location": "Amman, Jordan",
+  "date_posted": "2026-05-07",
+  "ref_number": "",
+  "career_level": "Junior",
+  "years_experience": "2-3",
+  "degree": "Degree in Administrative Financial Sciences or related field",
+  "industry": "Banking and Financial Services / Information Security",
+  "description": "Capture and investigate Data Loss Prevention (DLP) alerts. Investigate blocked alerts with medium and high severity, identify reasons for alerts, assess legitimacy of data transfers, and coordinate with respective departments and SOC team to determine if events are legitimate activities or security incidents.\n\nResponsibilities:\n- Capture all DLP alerts\n- Investigate blocked alerts with medium and high severity\n- Investigate reason of the alert and legitimacy of data transfer\n- Discuss with respective department managers to verify if data transfer is legitimate or a security incident\n- Investigate forensics data with the help of SOC Team\n- Escalate cases of confirmed security incidents to IT Security\n- Fill exception forms for legitimate blocked activities (false positives)\n- Conduct periodical investigations on low severity alerts on sampling basis\n- Fine tune alerts as part of continuous improvement\n- Review all types of alerts through statistical reports\n- Provide recommendations for enhancing rules and reducing false positives\n- Assist Senior DLP Analyst in preparing monthly reports with trends analysis\n\nRequirements:\n- Degree in Administrative Financial Sciences or related field\n- 2-3 years experience in various sections of the bank and their departments\n- Very good command of English and Arabic\n- Knowledge of bank's related products and services\n- Knowledge of related policies and procedures (internal, CBJ, international)\n- Investigation skills\n- Reporting and recommendation skills\n- Computer skills",
+  "scraped_at": "2026-05-08T00:12:28"
+}

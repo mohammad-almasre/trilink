@@ -1,0 +1,8 @@
+streamlit
+google-genai
+chromadb
+sentence-transformers
+pdfplumber
+plotly
+pandas
+python-dotenv

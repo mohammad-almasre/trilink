@@ -1,0 +1,61 @@
+{
+  "id": "cv_007_8a3c95",
+  "personal_info": {
+    "name": "Hala Batayneh",
+    "email": "hala.batayneh@gmail.com",
+    "phone": "+962 77 941 1525",
+    "location": "Madaba, Jordan"
+  },
+  "education": [
+    {
+      "degree": "B.E",
+      "field": "Computer Science and Engineering",
+      "institution": "Amman Arab University",
+      "graduation_year": 2023
+    },
+    {
+      "degree": "HSC",
+      "field": "",
+      "institution": "Al-Balqa Applied University",
+      "graduation_year": 2022
+    }
+  ],
+  "experience": [
+    {
+      "title": "Java Developer",
+      "company": "Orange Jordan",
+      "duration": "1 year",
+      "level": ""
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "C",
+      "C++",
+      "J2EE"
+    ],
+    "frameworks": [
+      "Spring",
+      "Hibernate"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "junior",
+  "source": "hehhe89_adapted"
+}

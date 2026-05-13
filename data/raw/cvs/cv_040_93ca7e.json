@@ -1,0 +1,60 @@
+{
+  "id": "cv_040_93ca7e",
+  "personal_info": {
+    "name": "Hassan Nsour",
+    "email": "hassan.nsour@outlook.com",
+    "phone": "+962 79 493 9099",
+    "location": "Aqaba, Jordan"
+  },
+  "education": [
+    {
+      "degree": "MSc",
+      "field": "Computer Science",
+      "institution": "Al-Balqa Applied University",
+      "graduation_year": 2021
+    },
+    {
+      "degree": "BSc",
+      "field": "Computer Science",
+      "institution": "German Jordanian University",
+      "graduation_year": 2018
+    }
+  ],
+  "experience": [
+    {
+      "title": "Python RESTful API developer",
+      "company": "Zain Jordan",
+      "duration": "1 year",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Python",
+      "Java"
+    ],
+    "frameworks": [
+      "Flask",
+      "Django"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}

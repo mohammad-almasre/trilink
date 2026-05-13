@@ -1,0 +1,106 @@
+{
+  "from_cache": false,
+  "cv_id": "cv_003_69a3f9",
+  "results": [
+    {
+      "job_id": "synthetic_tech_entry_008",
+      "title": "Junior DevOps Engineer",
+      "company": "Progressoft",
+      "location": "Amman, Jordan",
+      "score": 0.95,
+      "explanation": "This role is a perfect match in title (Junior DevOps Engineer), seniority (entry), and sector. Nabil's 1 year of experience as a DevOps Engineer, coupled with strong programming skills (C, Java, SQL), provides a solid foundation for this position. The Amman location is also a reasonable commute from Madaba.",
+      "missing_skills": [
+        "Cloud platforms (AWS/Azure/GCP)",
+        "CI/CD tools (Jenkins/GitLab CI)",
+        "Containerization (Docker/Kubernetes)",
+        "Scripting (Python/Bash)",
+        "Infrastructure as Code (Terraform/Ansible)"
+      ],
+      "recommendations": [
+        "Gain hands-on experience with a major cloud provider (e.g., AWS Certified Cloud Practitioner).",
+        "Learn a popular CI/CD tool like Jenkins or GitLab CI/CD.",
+        "Familiarize yourself with Docker and basic containerization concepts."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_junior_009",
+      "title": "Junior DevOps Engineer",
+      "company": "Umniah",
+      "location": "Amman, Jordan",
+      "score": 0.93,
+      "explanation": "This is another strong match for Nabil, aligning perfectly with his DevOps Engineer experience, tech sector background, and suitable seniority level. His existing programming skills and 1 year of experience are valuable assets for a role focused on strengthening IT operations and continuous integration/delivery (CI/CD).",
+      "missing_skills": [
+        "Cloud infrastructure management",
+        "CI/CD pipeline implementation",
+        "Configuration management (Ansible/Puppet)",
+        "Monitoring tools (Prometheus/Grafana)",
+        "Linux administration"
+      ],
+      "recommendations": [
+        "Deepen knowledge in CI/CD pipeline automation and best practices.",
+        "Explore configuration management tools like Ansible.",
+        "Develop proficiency in Linux command-line and system administration."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_entry_029",
+      "title": "Junior DevOps Engineer",
+      "company": "Zain Jordan",
+      "location": "Amman, Jordan",
+      "score": 0.92,
+      "explanation": "This Junior DevOps Engineer role at Zain Jordan is an excellent fit, matching Nabil's current title, entry-level seniority, and tech sector experience. His foundational programming skills and 1 year of practical DevOps experience make him a strong candidate for contributing to an expanding engineering function.",
+      "missing_skills": [
+        "Version control systems (Git)",
+        "Scripting languages (Python/Bash)",
+        "Automation tools",
+        "Network protocols",
+        "Security best practices in DevOps"
+      ],
+      "recommendations": [
+        "Strengthen Git proficiency for collaborative development.",
+        "Learn Python or Bash for automation scripting.",
+        "Research common DevOps automation tools and practices."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_entry_010",
+      "title": "Fresh Graduate Software Engineer",
+      "company": "Tamatem Games",
+      "location": "Zarqa, Jordan",
+      "score": 0.9,
+      "explanation": "Nabil's previous employment as a DevOps Engineer at Tamatem Games is a significant advantage for this Fresh Graduate Software Engineer role, indicating familiarity with the company culture and systems. His 1 year of experience and strong programming skills (Java, SQL, Javascript) are highly relevant, despite the 'Fresh Graduate' title.",
+      "missing_skills": [
+        "Specific game development frameworks/engines",
+        "Advanced data structures and algorithms",
+        "Software design patterns",
+        "Unit testing frameworks",
+        "Agile methodologies"
+      ],
+      "recommendations": [
+        "Highlight previous contributions at Tamatem Games in his application.",
+        "Emphasize his software development skills and how they apply to game development.",
+        "Prepare to discuss how his DevOps experience can benefit a software engineering role."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_junior_001",
+      "title": "Software Developer",
+      "company": "Aramex",
+      "location": "Amman, Jordan",
+      "score": 0.88,
+      "explanation": "Although titled 'Software Developer,' the job description explicitly states it's within the 'DevOps & Platform team,' making it highly relevant to Nabil's DevOps background. His 1 year of experience and strong programming skills (C, Java, SQL, Javascript) align well with a junior-level software development role in such a team.",
+      "missing_skills": [
+        "Specific development frameworks (e.g., Spring for Java)",
+        "API design principles",
+        "Database optimization techniques",
+        "Cloud-native development",
+        "Microservices architecture"
+      ],
+      "recommendations": [
+        "Tailor his resume to emphasize how his DevOps experience supports software development.",
+        "Research Aramex's tech stack and highlight relevant skills.",
+        "Showcase projects demonstrating full-stack or backend development capabilities."
+      ]
+    }
+  ]
+}

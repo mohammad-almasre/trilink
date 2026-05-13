@@ -1,0 +1,67 @@
+{
+  "id": "cv_028_a55411",
+  "personal_info": {
+    "name": "Abeer Jaradat",
+    "email": "abeer.jaradat@gmail.com",
+    "phone": "+962 78 889 3143",
+    "location": "Amman, Jordan"
+  },
+  "education": [
+    {
+      "degree": "ME",
+      "field": "Computers",
+      "institution": "Middle East University",
+      "graduation_year": 2022
+    },
+    {
+      "degree": "SSC",
+      "field": "General Education",
+      "institution": "German Jordanian University",
+      "graduation_year": 2025
+    }
+  ],
+  "experience": [
+    {
+      "title": "Java Developer",
+      "company": "Greater Amman Municipality",
+      "duration": "1 year",
+      "level": "entry-level"
+    },
+    {
+      "title": "Trainer",
+      "company": "Atypon",
+      "duration": "1 year",
+      "level": "mid-level"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Java",
+      "C",
+      "C++"
+    ],
+    "frameworks": [
+      "Hibernate",
+      "Spring"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "intermediate"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "junior",
+  "source": "hehhe89_adapted"
+}

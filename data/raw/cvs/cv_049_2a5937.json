@@ -1,0 +1,55 @@
+{
+  "id": "cv_049_2a5937",
+  "personal_info": {
+    "name": "Hassan Al-Masri",
+    "email": "hassan.almasri@yahoo.com",
+    "phone": "+962 77 765 2124",
+    "location": "Amman, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Amman Arab University",
+      "graduation_year": 2016
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Aramex",
+      "duration": "2 years",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "Risk analysis",
+      "tax-return income calc",
+      "DU/LP",
+      "FNMA/FHLMC"
+    ],
+    "soft_skills": [
+      "data entry",
+      "workflows; PMI MI Diamond award; authority to $750k; 4.5 files/day; HARP audits; staff training."
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "entry",
+  "source": "careercorpus_adapted"
+}

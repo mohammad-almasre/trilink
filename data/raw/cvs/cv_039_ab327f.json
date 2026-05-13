@@ -1,0 +1,48 @@
+{
+  "id": "cv_039_ab327f",
+  "personal_info": {
+    "name": "Sara Batayneh",
+    "email": "sara.batayneh@gmail.com",
+    "phone": "+962 77 250 1400",
+    "location": "Salt, Jordan"
+  },
+  "education": [
+    {
+      "degree": "B.E",
+      "field": "Technology",
+      "institution": "University of Jordan",
+      "graduation_year": 2021
+    }
+  ],
+  "experience": [
+    {
+      "title": "Network Security Engineer",
+      "company": "Extensya",
+      "duration": "1 year",
+      "level": "Not Provided"
+    }
+  ],
+  "skills": {
+    "programming_languages": [],
+    "frameworks": [],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "intermediate"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}

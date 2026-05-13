@@ -1,0 +1,65 @@
+{
+  "id": "cv_008_5dedc5",
+  "personal_info": {
+    "name": "Reem Awamleh",
+    "email": "reem.awamleh@outlook.com",
+    "phone": "+962 78 246 5339",
+    "location": "Mafraq, Jordan"
+  },
+  "education": [
+    {
+      "degree": "High School",
+      "field": "Science",
+      "institution": "German Jordanian University",
+      "graduation_year": 2021
+    },
+    {
+      "degree": "Secondary School",
+      "field": "General",
+      "institution": "Isra University",
+      "graduation_year": 2022
+    }
+  ],
+  "experience": [
+    {
+      "title": "Java Developer",
+      "company": "Jo Academy",
+      "duration": "1 year",
+      "level": "mid"
+    },
+    {
+      "title": "Java Developer",
+      "company": "Atypon",
+      "duration": "1 year",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Java"
+    ],
+    "frameworks": [
+      "Spring",
+      "Hibernate"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "intermediate"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "junior",
+  "source": "hehhe89_adapted"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cv_053_03d636",
+  "personal_info": {
+    "name": "Zaid Nsour",
+    "email": "zaid.nsour@gmail.com",
+    "phone": "+962 78 470 8532",
+    "location": "Karak, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Isra University",
+      "graduation_year": 2018
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Atypon",
+      "duration": "2 years",
+      "level": "junior"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "Public speaking; MS/Google Suite; KPI-based training; strategic sales facilitation; account management. Trained 600+ employees annually; directed 100+ events; exceeded 794% of goals ($1.2M sales in 35 days)."
+    ],
+    "soft_skills": [
+      "Communication",
+      "Teamwork"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "entry",
+  "source": "careercorpus_adapted"
+}

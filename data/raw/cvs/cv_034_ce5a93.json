@@ -1,0 +1,57 @@
+{
+  "id": "cv_034_ce5a93",
+  "personal_info": {
+    "name": "Ahmad Nsour",
+    "email": "ahmad.nsour@outlook.com",
+    "phone": "+962 78 546 9379",
+    "location": "Madaba, Jordan"
+  },
+  "education": [
+    {
+      "degree": "B.E.",
+      "field": "Unknown",
+      "institution": "Jordan University of Science and Technology",
+      "graduation_year": 2024
+    }
+  ],
+  "experience": [
+    {
+      "title": "DevOps Engineer",
+      "company": "Jo Academy",
+      "duration": "1 year",
+      "level": "Unknown"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "C",
+      "SQL",
+      "PL/SQL",
+      "JAVA",
+      "JAVAEE",
+      "Javascript",
+      "HTML",
+      "CSS"
+    ],
+    "frameworks": [],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}

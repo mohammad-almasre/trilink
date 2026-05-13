@@ -1,0 +1,46 @@
+{
+  "from_cache": false,
+  "job_id": "manual_zain_jordan_001",
+  "results": [
+    {
+      "cv_id": "cv_031_3121c9",
+      "name": "Anas Nsour",
+      "sector": "business_finance",
+      "seniority_level": "junior",
+      "score": 0.95,
+      "explanation": "Anas's Business Analyst experience, including a year at Zain Jordan, directly aligns with defining technical requirements and identifying business needs for new products. His Computer Science degree and junior level make him an exceptional fit for this enterprise business intern position."
+    },
+    {
+      "cv_id": "cv_025_4cad85",
+      "name": "Dina Al-Omari",
+      "sector": "business_finance",
+      "seniority_level": "mid",
+      "score": 0.93,
+      "explanation": "As a recent Computer Engineering graduate (2023) with Business Analyst experience, Dina is highly qualified to define technical requirements and contribute to product feasibility. Her background in RPA also suggests strong analytical and process improvement skills relevant to the role."
+    },
+    {
+      "cv_id": "cv_017_3ed4d7",
+      "name": "Nabil Awamleh",
+      "sector": "tech",
+      "seniority_level": "mid",
+      "score": 0.9,
+      "explanation": "Nabil is a recent Commerce graduate (2024) with Project Manager experience, directly meeting the project management requirement. His strong technical skills and experience with Agile methodologies are valuable for supporting product development and cross-functional collaboration."
+    },
+    {
+      "cv_id": "cv_021_0c3046",
+      "name": "Hala Nsour",
+      "sector": "tech",
+      "seniority_level": "entry",
+      "score": 0.88,
+      "explanation": "Hala's entry-level experience as a Software Testing & Automation Engineer directly matches the job's responsibilities for testing, pre-launch validation, and troubleshooting. Her IT background further strengthens her suitability for supporting product performance and continuous improvement."
+    },
+    {
+      "cv_id": "cv_004_7e2399",
+      "name": "Abeer Rawashdeh",
+      "sector": "business_finance",
+      "seniority_level": "mid",
+      "score": 0.84,
+      "explanation": "As a very recent Electronics Engineering graduate (2024), Abeer fits the 'fresh graduate' criteria perfectly. Her experience as a Project Lead and Project Engineer demonstrates valuable skills in coordination, follow-up, and supporting product-related initiatives."
+    }
+  ]
+}

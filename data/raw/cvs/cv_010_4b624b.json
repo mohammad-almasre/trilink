@@ -1,0 +1,51 @@
+{
+  "id": "cv_010_4b624b",
+  "personal_info": {
+    "name": "Tariq Ababneh",
+    "email": "tariq.ababneh@outlook.com",
+    "phone": "+962 78 666 1188",
+    "location": "Karak, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BE",
+      "field": "Electronics & Communication",
+      "institution": "Middle East University",
+      "graduation_year": 2019
+    }
+  ],
+  "experience": [
+    {
+      "title": "Jr. Java Developer",
+      "company": "Greater Amman Municipality",
+      "duration": "1 year",
+      "level": "junior"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Java",
+      "JavaScript"
+    ],
+    "frameworks": [],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}

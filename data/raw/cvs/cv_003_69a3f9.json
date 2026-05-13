@@ -1,0 +1,59 @@
+{
+  "id": "cv_003_69a3f9",
+  "personal_info": {
+    "name": "Nabil Nsour",
+    "email": "nabil.nsour@yahoo.com",
+    "phone": "+962 77 320 6514",
+    "location": "Madaba, Jordan"
+  },
+  "education": [
+    {
+      "degree": "B.E.",
+      "field": "Not Provided",
+      "institution": "Jordan University of Science and Technology",
+      "graduation_year": 2019
+    }
+  ],
+  "experience": [
+    {
+      "title": "DevOps Engineer",
+      "company": "Tamatem Games",
+      "duration": "1 year",
+      "level": "Not Provided"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "C",
+      "SQL",
+      "PL/SQL",
+      "JAVA",
+      "JAVAEE",
+      "Javascript",
+      "HTML",
+      "CSS"
+    ],
+    "frameworks": [
+      "Not Provided"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}

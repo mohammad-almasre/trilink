@@ -1,0 +1,56 @@
+{
+  "id": "cv_020_e9be84",
+  "personal_info": {
+    "name": "Tariq Awamleh",
+    "email": "tariq.awamleh@gmail.com",
+    "phone": "+962 78 160 3697",
+    "location": "Karak, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Computer Science",
+      "institution": "Al-Balqa Applied University",
+      "graduation_year": 2018
+    }
+  ],
+  "experience": [
+    {
+      "title": "Machine Learning Engineer Intern",
+      "company": "Tamatem Games",
+      "duration": "1 year",
+      "level": "intern"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Python",
+      "JavaScript",
+      "Java"
+    ],
+    "frameworks": [
+      "PyTorch",
+      "FastAPI",
+      "React"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}

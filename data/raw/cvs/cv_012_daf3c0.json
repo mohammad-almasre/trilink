@@ -1,0 +1,66 @@
+{
+  "id": "cv_012_daf3c0",
+  "personal_info": {
+    "name": "Abeer Toukan",
+    "email": "abeer.toukan@gmail.com",
+    "phone": "+962 78 880 3646",
+    "location": "Aqaba, Jordan"
+  },
+  "education": [
+    {
+      "degree": "B.E.",
+      "field": "Information Technology",
+      "institution": "Philadelphia University",
+      "graduation_year": 2018
+    },
+    {
+      "degree": "Diploma",
+      "field": "",
+      "institution": "Applied Science Private University",
+      "graduation_year": 2023
+    }
+  ],
+  "experience": [
+    {
+      "title": "Java Developer",
+      "company": "Extensya",
+      "duration": "1 year",
+      "level": ""
+    },
+    {
+      "title": "Java Developer",
+      "company": "Aramex",
+      "duration": "1 year",
+      "level": ""
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Java",
+      "J2EE",
+      "Swift",
+      "HTML",
+      "Shell Script"
+    ],
+    "frameworks": [],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "junior",
+  "source": "hehhe89_adapted"
+}

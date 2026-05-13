@@ -1,0 +1,54 @@
+{
+  "id": "cv_047_66f20f",
+  "personal_info": {
+    "name": "Dalal Al-Rahahleh",
+    "email": "dalal.alrahahleh@yahoo.com",
+    "phone": "+962 79 677 1444",
+    "location": "Amman, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Jordan University of Science and Technology",
+      "graduation_year": 2022
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Bank al Etihad",
+      "duration": "4 years",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "Sales/loan origination",
+      "consultative selling",
+      "branch ops/compliance",
+      "training/coaching"
+    ],
+    "soft_skills": [
+      "audits/reconcilements. Licensed Financial Specialist (2008–2010). Windsor Capital Top/Platinum/Gold/Silver awards; Top Sales Producer."
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "junior",
+  "source": "careercorpus_adapted"
+}

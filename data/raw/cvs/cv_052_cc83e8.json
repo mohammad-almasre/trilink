@@ -1,0 +1,54 @@
+{
+  "id": "cv_052_cc83e8",
+  "personal_info": {
+    "name": "Ahmad Smadi",
+    "email": "ahmad.smadi@outlook.com",
+    "phone": "+962 77 455 9728",
+    "location": "Irbid, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Al-Balqa Applied University",
+      "graduation_year": 2021
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Orange Jordan",
+      "duration": "5 years",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "Team building",
+      "prospecting",
+      "underwriting guidelines",
+      "fixed income/insurance"
+    ],
+    "soft_skills": [
+      "Excel/Office. NMLS 528972; multi-state MLO licenses. President’s Club; $6.3k rev/loan; 10 fundings/mo."
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "junior",
+  "source": "careercorpus_adapted"
+}

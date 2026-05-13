@@ -1,0 +1,60 @@
+{
+  "id": "cv_029_a25e2b",
+  "personal_info": {
+    "name": "Ahmad Al-Zoubi",
+    "email": "ahmad.alzoubi@outlook.com",
+    "phone": "+962 77 954 7049",
+    "location": "Zarqa, Jordan"
+  },
+  "education": [
+    {
+      "degree": "B.E",
+      "field": "Electronics",
+      "institution": "Applied Science Private University",
+      "graduation_year": 2020
+    }
+  ],
+  "experience": [
+    {
+      "title": "Operations Manager",
+      "company": "Atypon",
+      "duration": "1 year",
+      "level": "senior"
+    },
+    {
+      "title": "Project Lead",
+      "company": "Bank al Etihad",
+      "duration": "1 year",
+      "level": "mid-senior"
+    },
+    {
+      "title": "Project Engineer",
+      "company": "Hikma Pharmaceuticals",
+      "duration": "1 year",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [],
+    "frameworks": [],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "mid",
+  "source": "hehhe89_adapted"
+}

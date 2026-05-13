@@ -1,0 +1,46 @@
+{
+  "from_cache": false,
+  "job_id": "synthetic_tech_mid_001",
+  "results": [
+    {
+      "cv_id": "cv_028_a55411",
+      "name": "Abeer Jaradat",
+      "sector": "tech",
+      "seniority_level": "junior",
+      "score": 0.85,
+      "explanation": "Abeer is a Java Developer with strong backend skills (Hibernate, Spring) which are crucial for enterprise systems. Her Master's degree in Computers and Amman location are additional advantages, making her a strong candidate despite the \"junior\" title."
+    },
+    {
+      "cv_id": "cv_007_8a3c95",
+      "name": "Hala Batayneh",
+      "sector": "tech",
+      "seniority_level": "junior",
+      "score": 0.82,
+      "explanation": "Hala possesses a solid Java development background, including J2EE, Spring, and Hibernate, which are highly relevant for Aramex's global platforms. Her experience as a Java Developer aligns well with the core requirements of the role."
+    },
+    {
+      "cv_id": "cv_014_73f19e",
+      "name": "Sami Awamleh",
+      "sector": "tech",
+      "seniority_level": "junior",
+      "score": 0.8,
+      "explanation": "Sami brings valuable experience as a Python Developer/analyst, demonstrating proficiency in Python, Java, and Django. His two years of relevant experience and diverse skill set make him a strong contender for contributing to Aramex's varied technology initiatives."
+    },
+    {
+      "cv_id": "cv_034_ce5a93",
+      "name": "Ahmad Nsour",
+      "sector": "tech",
+      "seniority_level": "entry",
+      "score": 0.78,
+      "explanation": "Ahmad's role as a DevOps Engineer, coupled with a broad technical skillset including Java, SQL, and JavaScript, indicates a strong understanding of the full software development lifecycle. This makes him a valuable asset for building and deploying scalable solutions, aligning with Aramex's needs."
+    },
+    {
+      "cv_id": "cv_038_2cd69f",
+      "name": "Tariq Obeidat",
+      "sector": "tech",
+      "seniority_level": "entry",
+      "score": 0.75,
+      "explanation": "Tariq's experience as a Java Developer with skills in J2EE, Spring MVC, and frontend technologies like Ionic 3 and AngularJS demonstrates a well-rounded development capability. He has the foundational skills to contribute to Aramex's cutting-edge platforms."
+    }
+  ]
+}

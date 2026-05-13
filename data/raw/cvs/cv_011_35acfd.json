@@ -1,0 +1,51 @@
+{
+  "id": "cv_011_35acfd",
+  "personal_info": {
+    "name": "Sara Smadi",
+    "email": "sara.smadi@gmail.com",
+    "phone": "+962 78 103 5315",
+    "location": "Mafraq, Jordan"
+  },
+  "education": [
+    {
+      "degree": "Masters",
+      "field": "science information technology",
+      "institution": "Philadelphia University",
+      "graduation_year": 2020
+    }
+  ],
+  "experience": [
+    {
+      "title": "Devops Engineer",
+      "company": "KADDB",
+      "duration": "1 year",
+      "level": "Unknown"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "C",
+      "Core Java"
+    ],
+    "frameworks": [],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}

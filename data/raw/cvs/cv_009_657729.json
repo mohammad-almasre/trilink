@@ -1,0 +1,63 @@
+{
+  "id": "cv_009_657729",
+  "personal_info": {
+    "name": "Noor Batayneh",
+    "email": "noor.batayneh@outlook.com",
+    "phone": "+962 78 193 1771",
+    "location": "Zarqa, Jordan"
+  },
+  "education": [
+    {
+      "degree": "B.E.",
+      "field": "Computer Technology",
+      "institution": "Jordan University of Science and Technology",
+      "graduation_year": 2020
+    },
+    {
+      "degree": "HSC",
+      "field": "",
+      "institution": "Middle East University",
+      "graduation_year": 2020
+    }
+  ],
+  "experience": [
+    {
+      "title": "Java Developer",
+      "company": "Atypon",
+      "duration": "1 year",
+      "level": ""
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Java",
+      "SQL",
+      "PL/SQL",
+      "C",
+      "C++"
+    ],
+    "frameworks": [
+      "JSP",
+      "Ext JS"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "intermediate"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}

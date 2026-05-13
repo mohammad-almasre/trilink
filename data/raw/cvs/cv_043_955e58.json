@@ -1,0 +1,54 @@
+{
+  "id": "cv_043_955e58",
+  "personal_info": {
+    "name": "Yousef Shatnawi",
+    "email": "yousef.shatnawi@outlook.com",
+    "phone": "+962 78 340 5451",
+    "location": "Irbid, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Yarmouk University",
+      "graduation_year": 2021
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Greater Amman Municipality",
+      "duration": "1 years",
+      "level": "junior"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "NMLS #1796859; business development; project management; Confluence/Jira/Salesforce/SQL; financial analysis & statements; pricing strategy; budgeting; credit/underwriting; due diligence; documentation; marketing & PR; MS Office",
+      "G Suite",
+      "Keynote; bilingual Mandarin. Top 1 Mortgage Originator & Top 3 Loan Sales (North Denver); drove +200% membership growth; +10% reporting efficiency."
+    ],
+    "soft_skills": [
+      "Communication",
+      "Teamwork"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "entry",
+  "source": "careercorpus_adapted"
+}

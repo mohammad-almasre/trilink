@@ -1,0 +1,37 @@
+{
+  "target_total": 150,
+  "current_real": 27,
+  "synthetic_needed": 123,
+  "gaps": [
+    {
+      "sector": "business_finance",
+      "seniority_level": "entry",
+      "count": 38
+    },
+    {
+      "sector": "business_finance",
+      "seniority_level": "junior",
+      "count": 13
+    },
+    {
+      "sector": "business_finance",
+      "seniority_level": "mid",
+      "count": 10
+    },
+    {
+      "sector": "tech",
+      "seniority_level": "entry",
+      "count": 33
+    },
+    {
+      "sector": "tech",
+      "seniority_level": "junior",
+      "count": 21
+    },
+    {
+      "sector": "tech",
+      "seniority_level": "mid",
+      "count": 8
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "showcase_cvs": [
+    {
+      "cv_id": "cv_001_6b09df",
+      "filename": "cv_001_6b09df.json",
+      "label": "Omar Jaradat -- Python Developer (tech, entry)",
+      "name": "Omar Jaradat",
+      "sector": "tech",
+      "seniority_level": "entry"
+    },
+    {
+      "cv_id": "cv_003_69a3f9",
+      "filename": "cv_003_69a3f9.json",
+      "label": "Nabil Nsour -- DevOps Engineer (tech, entry)",
+      "name": "Nabil Nsour",
+      "sector": "tech",
+      "seniority_level": "entry"
+    },
+    {
+      "cv_id": "cv_007_8a3c95",
+      "filename": "cv_007_8a3c95.json",
+      "label": "Hala Batayneh -- Java Developer (tech, junior)",
+      "name": "Hala Batayneh",
+      "sector": "tech",
+      "seniority_level": "junior"
+    },
+    {
+      "cv_id": "cv_017_3ed4d7",
+      "filename": "cv_017_3ed4d7.json",
+      "label": "Nabil Awamleh -- Project Manager (tech, mid)",
+      "name": "Nabil Awamleh",
+      "sector": "tech",
+      "seniority_level": "mid"
+    },
+    {
+      "cv_id": "cv_002_285e25",
+      "filename": "cv_002_285e25.json",
+      "label": "Khaled Batayneh -- Operations Manager (business_finance, mid)",
+      "name": "Khaled Batayneh",
+      "sector": "business_finance",
+      "seniority_level": "mid"
+    }
+  ],
+  "showcase_jobs": [
+    {
+      "job_id": "manual_zain_jordan_001",
+      "label": "Zain Youth Program — Enterprise Business Intern @ Zain Jordan (tech, entry)",
+      "title": "Zain Youth Program — Enterprise Business Intern",
+      "company": "Zain Jordan",
+      "sector": "tech",
+      "seniority_level": "entry"
+    },
+    {
+      "job_id": "synthetic_tech_entry_001",
+      "label": "Junior Software Developer @ Aramex (tech, entry)",
+      "title": "Junior Software Developer",
+      "company": "Aramex",
+      "sector": "tech",
+      "seniority_level": "entry"
+    },
+    {
+      "job_id": "synthetic_tech_mid_001",
+      "label": "Senior Software Engineer @ Aramex (tech, mid)",
+      "title": "Senior Software Engineer",
+      "company": "Aramex",
+      "sector": "tech",
+      "seniority_level": "mid"
+    },
+    {
+      "job_id": "synthetic_business_finance_entry_001",
+      "label": "Accountant @ Hikma Pharmaceuticals (business_finance, entry)",
+      "title": "Accountant",
+      "company": "Hikma Pharmaceuticals",
+      "sector": "business_finance",
+      "seniority_level": "entry"
+    },
+    {
+      "job_id": "manual_aramex_001",
+      "label": "Senior Business Analyst — Digital and Technology Planning & Finance @ Aramex (business_finance, mid)",
+      "title": "Senior Business Analyst — Digital and Technology Planning & Finance",
+      "company": "Aramex",
+      "sector": "business_finance",
+      "seniority_level": "mid"
+    }
+  ]
+}

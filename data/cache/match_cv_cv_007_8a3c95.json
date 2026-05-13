@@ -1,0 +1,106 @@
+{
+  "from_cache": false,
+  "cv_id": "cv_007_8a3c95",
+  "results": [
+    {
+      "job_id": "synthetic_tech_entry_022",
+      "title": "Junior Software Developer",
+      "company": "Umniah",
+      "location": "Amman, Jordan",
+      "score": 0.95,
+      "explanation": "Hala's 1 year of experience as a Java Developer, coupled with her J2EE, Spring, and Hibernate skills, makes her an excellent fit for a Junior Software Developer role. Her degree in Computer Science and Engineering further strengthens her foundational knowledge for Umniah's tech department.",
+      "missing_skills": [
+        "Cloud platforms (AWS/Azure/GCP)",
+        "Specific database technologies (e.g., SQL, NoSQL)",
+        "CI/CD tools (e.g., Jenkins, GitLab CI)",
+        "Containerization (Docker)",
+        "Scripting languages (e.g., Python)"
+      ],
+      "recommendations": [
+        "Research Umniah's specific tech stack and mention any transferable skills or eagerness to learn.",
+        "Prepare for general software engineering interview questions, including data structures and algorithms.",
+        "Showcase any personal projects that demonstrate broader software development capabilities."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_junior_001",
+      "title": "Software Developer",
+      "company": "Aramex",
+      "location": "Amman, Jordan",
+      "score": 0.93,
+      "explanation": "With a year of professional Java development experience and a strong academic background in Computer Science, Hala is well-suited for a Software Developer position at Aramex. Her proficiency in J2EE, Spring, and Hibernate aligns perfectly with typical backend development needs in a logistics company.",
+      "missing_skills": [
+        "Logistics domain knowledge",
+        "Microservices architecture",
+        "Specific cloud services",
+        "Message queuing systems (e.g., Kafka, RabbitMQ)",
+        "Performance optimization techniques"
+      ],
+      "recommendations": [
+        "Highlight her experience at Orange Jordan and how it translates to a fast-paced, operational environment like Aramex.",
+        "Familiarize herself with common DevOps practices and tools relevant to software deployment.",
+        "Emphasize her problem-solving and teamwork skills, crucial for complex logistics systems."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_entry_001",
+      "title": "Junior Software Developer",
+      "company": "Aramex",
+      "location": "Amman, Jordan",
+      "score": 0.92,
+      "explanation": "Hala's 1 year of Java development experience and her strong grasp of J2EE, Spring, and Hibernate make her an ideal candidate for this Junior Software Developer role within Aramex's infrastructure team. Her Computer Science degree provides a solid theoretical foundation.",
+      "missing_skills": [
+        "Infrastructure-as-Code (e.g., Terraform, Ansible)",
+        "Linux/Unix administration",
+        "Networking fundamentals",
+        "Monitoring and logging tools (e.g., Prometheus, ELK stack)",
+        "Scripting for automation (e.g., Python, Bash)"
+      ],
+      "recommendations": [
+        "Tailor her resume to emphasize her backend development experience and its relevance to infrastructure.",
+        "Prepare to discuss her experience with software lifecycle and deployment processes.",
+        "Show initiative in learning new tools relevant to infrastructure development and automation."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_entry_005",
+      "title": "Junior Web Developer",
+      "company": "Mawdoo3",
+      "location": "Amman, Jordan",
+      "score": 0.88,
+      "explanation": "Hala's expertise in J2EE, Spring, and Hibernate demonstrates strong backend web development capabilities, making her a great fit for a Junior Web Developer role. Her 1 year of experience as a Java Developer at Orange Jordan provides practical application of these skills in a professional setting.",
+      "missing_skills": [
+        "Frontend technologies (e.g., JavaScript, React/Angular/Vue, HTML/CSS)",
+        "Responsive design principles",
+        "RESTful API design",
+        "Version control best practices (Gitflow)",
+        "Testing frameworks (e.g., Jest for frontend)"
+      ],
+      "recommendations": [
+        "Focus on her backend strengths and express willingness to learn frontend technologies.",
+        "Showcase any personal projects that involve web development, even if backend-focused.",
+        "Research Mawdoo3's specific tech stack for web development and mention any transferable skills."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_entry_026",
+      "title": "Junior Web Developer",
+      "company": "Jordan Kuwait Bank",
+      "location": "Amman, Jordan",
+      "score": 0.87,
+      "explanation": "Hala's 1 year of experience as a Java Developer, combined with her J2EE, Spring, and Hibernate skills, aligns well with the backend requirements of a Junior Web Developer role, especially in the financial sector. Her Computer Science background provides a strong base for developing robust digital products.",
+      "missing_skills": [
+        "Frontend web development (HTML, CSS, JavaScript frameworks)",
+        "Financial domain knowledge",
+        "Security best practices for banking applications",
+        "Specific database systems (e.g., Oracle, SQL Server)",
+        "Regulatory compliance knowledge"
+      ],
+      "recommendations": [
+        "Highlight her experience in a large company (Orange Jordan) and its relevance to a structured, secure environment like a bank.",
+        "Express interest in learning financial technology (FinTech) and security aspects.",
+        "Prepare to discuss how her backend skills can contribute to scalable and secure web applications."
+      ]
+    }
+  ]
+}

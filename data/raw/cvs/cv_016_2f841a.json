@@ -1,0 +1,61 @@
+{
+  "id": "cv_016_2f841a",
+  "personal_info": {
+    "name": "Nabil Al-Tarawneh",
+    "email": "nabil.altarawneh@gmail.com",
+    "phone": "+962 77 980 6413",
+    "location": "Aqaba, Jordan"
+  },
+  "education": [
+    {
+      "degree": "B. Tech",
+      "field": "Computer Science & Engineering",
+      "institution": "Jordan University of Science and Technology",
+      "graduation_year": 2021
+    }
+  ],
+  "experience": [
+    {
+      "title": "Data Science Consultant",
+      "company": "Arab Bank",
+      "duration": "1 year",
+      "level": null
+    },
+    {
+      "title": null,
+      "company": "Extensya",
+      "duration": "1 year",
+      "level": null
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Python",
+      "R Studio"
+    ],
+    "frameworks": [
+      "Machine Learning",
+      "Data Visualization",
+      "Tableau"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "junior",
+  "source": "hehhe89_adapted"
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "aramex",
+    "name_en": "Aramex",
+    "name_ar": "أرامكس",
+    "sector": "tech",
+    "category": "corporate",
+    "size_estimate": "10000+",
+    "description": "Global logistics and transportation solutions company headquartered in Amman. Listed on Dubai Financial Market.",
+    "logo_path": "data/raw/logos/aramex.png"
+  },
+  {
+    "id": "hikma",
+    "name_en": "Hikma Pharmaceuticals",
+    "name_ar": "حكمة للأدوية",
+    "sector": "business_finance",
+    "category": "corporate",
+    "size_estimate": "8000+",
+    "description": "Multinational pharmaceutical company founded in Amman. Listed on London Stock Exchange. Develops, manufactures, and markets branded and non-branded generic medicines.",
+    "logo_path": "data/raw/logos/hikma.png"
+  },
+  {
+    "id": "orange_jordan",
+    "name_en": "Orange Jordan",
+    "name_ar": "أورانج الأردن",
+    "sector": "tech",
+    "category": "corporate",
+    "size_estimate": "2000+",
+    "description": "Leading telecommunications provider in Jordan. Subsidiary of Orange S.A. Offers mobile, fixed-line, internet, and enterprise ICT services.",
+    "logo_path": "data/raw/logos/orange_jordan.png"
+  },
+  {
+    "id": "zain_jordan",
+    "name_en": "Zain Jordan",
+    "name_ar": "زين الأردن",
+    "sector": "tech",
+    "category": "corporate",
+    "size_estimate": "1500+",
+    "description": "Major mobile telecommunications operator in Jordan. Part of Zain Group (Kuwait). Provides 4G/5G mobile services and digital solutions.",
+    "logo_path": "data/raw/logos/zain_jordan.png"
+  },
+  {
+    "id": "bank_al_etihad",
+    "name_en": "Bank al Etihad",
+    "name_ar": "بنك الاتحاد",
+    "sector": "business_finance",
+    "category": "corporate",
+    "size_estimate": "1500+",
+    "description": "One of the largest commercial banks in Jordan. Provides retail banking, corporate banking, treasury, and investment services.",
+    "logo_path": "data/raw/logos/bank_al_etihad.png"
+  },
+  {
+    "id": "giz",
+    "name_en": "GIZ Jordan",
+    "name_ar": "الوكالة الألمانية للتعاون الدولي",
+    "sector": "business_finance",
+    "category": "ngo_development",
+    "size_estimate": "500+",
+    "description": "German development agency operating in Jordan. Focuses on water, energy, employment, governance, and refugee support programs.",
+    "logo_path": "data/raw/logos/giz.png"
+  },
+  {
+    "id": "nrc",
+    "name_en": "Norwegian Refugee Council",
+    "name_ar": "المجلس النرويجي للاجئين",
+    "sector": "business_finance",
+    "category": "ngo_development",
+    "size_estimate": "300+",
+    "description": "International humanitarian organization providing assistance to refugees and displaced populations in Jordan. Programs include shelter, education, and legal aid.",
+    "logo_path": "data/raw/logos/nrc.png"
+  },
+  {
+    "id": "imc",
+    "name_en": "International Medical Corps",
+    "name_ar": "الفيلق الطبي الدولي",
+    "sector": "business_finance",
+    "category": "ngo_development",
+    "size_estimate": "200+",
+    "description": "Global humanitarian nonprofit providing emergency medical services and healthcare training in Jordan, particularly in refugee camps and host communities.",
+    "logo_path": "data/raw/logos/imc.png"
+  },
+  {
+    "id": "joc",
+    "name_en": "Jordan Olympic Committee",
+    "name_ar": "اللجنة الأولمبية الأردنية",
+    "sector": "business_finance",
+    "category": "ngo_development",
+    "size_estimate": "100+",
+    "description": "National Olympic committee overseeing sports development and Olympic participation in Jordan. Manages national sports federations and athlete programs.",
+    "logo_path": "data/raw/logos/joc.png"
+  },
+  {
+    "id": "ahliyyah_mutran",
+    "name_en": "Ahliyyah & Mutran Schools",
+    "name_ar": "مدرسة الأهلية والمطران",
+    "sector": "business_finance",
+    "category": "ngo_development",
+    "size_estimate": "300+",
+    "description": "Premier private schools in Amman offering IB curriculum (PYP, MYP, DP). Among the oldest and most prestigious educational institutions in Jordan.",
+    "logo_path": "data/raw/logos/ahliyyah_mutran.png"
+  },
+  {
+    "id": "estarta",
+    "name_en": "Estarta Solutions",
+    "name_ar": "إستارتا سولوشنز",
+    "sector": "tech",
+    "category": "midtier_corporate",
+    "size_estimate": "500+",
+    "description": "Jordanian IT outsourcing and managed services company. Provides software development, infrastructure management, and business process outsourcing.",
+    "logo_path": "data/raw/logos/estarta.png"
+  },
+  {
+    "id": "royal_jordanian",
+    "name_en": "Royal Jordanian",
+    "name_ar": "الملكية الأردنية",
+    "sector": "business_finance",
+    "category": "midtier_corporate",
+    "size_estimate": "4000+",
+    "description": "Flag carrier airline of Jordan headquartered in Amman. Member of the oneworld alliance. Serves destinations across Middle East, Europe, North America, and Asia.",
+    "logo_path": "data/raw/logos/royal_jordanian.png"
+  },
+  {
+    "id": "mawdoo3",
+    "name_en": "Mawdoo3",
+    "name_ar": "موضوع",
+    "sector": "tech",
+    "category": "midtier_corporate",
+    "size_estimate": "200+",
+    "description": "Jordanian AI and technology company. Built the largest Arabic content platform. Developing Arabic-language AI solutions including virtual assistants and NLP tools.",
+    "logo_path": "data/raw/logos/mawdoo3.png"
+  }
+]

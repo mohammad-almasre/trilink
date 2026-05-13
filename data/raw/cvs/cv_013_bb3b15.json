@@ -1,0 +1,61 @@
+{
+  "id": "cv_013_bb3b15",
+  "personal_info": {
+    "name": "Dalal Smadi",
+    "email": "dalal.smadi@gmail.com",
+    "phone": "+962 77 999 2290",
+    "location": "Aqaba, Jordan"
+  },
+  "education": [
+    {
+      "degree": "B. Tech",
+      "field": "Computer Science & Engineering",
+      "institution": "Jordan University of Science and Technology",
+      "graduation_year": 2025
+    }
+  ],
+  "experience": [
+    {
+      "title": "Data Science Consultant",
+      "company": "Orange Jordan",
+      "duration": "1 year",
+      "level": null
+    },
+    {
+      "title": null,
+      "company": "Greater Amman Municipality",
+      "duration": "1 year",
+      "level": null
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Python",
+      "R Studio"
+    ],
+    "frameworks": [
+      "Machine Learning",
+      "Data Visualization",
+      "Tableau"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}

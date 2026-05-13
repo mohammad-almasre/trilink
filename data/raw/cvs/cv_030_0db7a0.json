@@ -1,0 +1,61 @@
+{
+  "id": "cv_030_0db7a0",
+  "personal_info": {
+    "name": "Dalal Al-Tarawneh",
+    "email": "dalal.altarawneh@gmail.com",
+    "phone": "+962 79 355 2684",
+    "location": "Madaba, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BE",
+      "field": "Computer Engineering",
+      "institution": "Yarmouk University",
+      "graduation_year": 2024
+    },
+    {
+      "degree": "Diploma",
+      "field": "Computer Technology",
+      "institution": "Applied Science Private University",
+      "graduation_year": 2020
+    }
+  ],
+  "experience": [
+    {
+      "title": "Java Developer",
+      "company": "Mawdoo3",
+      "duration": "1 year",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Java",
+      "J2EE"
+    ],
+    "frameworks": [
+      "Spring MVC",
+      "Ionic 3",
+      "AngularJS"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "junior",
+  "source": "hehhe89_adapted"
+}

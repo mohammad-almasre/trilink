@@ -1,0 +1,103 @@
+{
+  "from_cache": false,
+  "cv_id": "cv_002_285e25",
+  "results": [
+    {
+      "job_id": "synthetic_business_finance_mid_006",
+      "title": "Operations Manager",
+      "company": "Housing Bank",
+      "location": "Amman, Jordan",
+      "score": 0.98,
+      "explanation": "Khaled is an excellent fit for this Operations Manager role, as it directly matches his current title, sector (business_finance), seniority (mid), and preferred location (Amman). His experience as an Operations Manager at Optimiza and Project Engineer at Arab Bank provides relevant background in the banking/financial sector operations.",
+      "missing_skills": [
+        "Specific banking operations software proficiency",
+        "In-depth knowledge of financial regulations",
+        "Advanced data analytics for operational efficiency",
+        "Process automation tools"
+      ],
+      "recommendations": [
+        "Highlight specific achievements in optimizing operational processes and improving efficiency.",
+        "Research Housing Bank's current operational challenges and propose how his experience can address them.",
+        "Consider certifications in Lean Six Sigma or other operational excellence methodologies."
+      ]
+    },
+    {
+      "job_id": "synthetic_business_finance_mid_009",
+      "title": "Project Manager — Business Operations",
+      "company": "Deloitte Jordan",
+      "location": "Aqaba, Jordan",
+      "score": 0.92,
+      "explanation": "This Project Manager role aligns well with Khaled's 'Project Lead' and 'Project Engineer' experience, complemented by his 'Operations Manager' background which involves business operations. The sector and seniority are a strong match, and his soft skills are highly valuable for project management.",
+      "missing_skills": [
+        "Specific project management certifications (e.g., PMP, Agile)",
+        "Consulting experience within a professional services firm",
+        "Advanced financial modeling for business cases",
+        "Stakeholder management in a complex consulting environment"
+      ],
+      "recommendations": [
+        "Emphasize quantifiable project management achievements and methodologies used in previous roles.",
+        "Tailor his CV to highlight experience in 'driving operational excellence and strategic change'.",
+        "Prepare to discuss how his experience translates to a consulting project management context."
+      ]
+    },
+    {
+      "job_id": "c5471bd43da5",
+      "title": "%D9%85%D8%B4%D8%BA%D9%84 %D9%86%D8%B8%D8%A7%D9%85 %D8%AA%D8%AD%D9%83%D9%85 %D8%B1%D8%A6%D9%8A%D8%B3%D9%8A",
+      "company": "Non-Medical",
+      "location": "Amman, Jordan",
+      "score": 0.88,
+      "explanation": "This technical operations role as a Main Control System Operator is a strong match, leveraging Khaled's B.E. in Electronics and his operations experience. The responsibilities of monitoring, troubleshooting, and programming control systems align well with an engineering background and an operational mindset, at the correct seniority and location.",
+      "missing_skills": [
+        "Specific knowledge of BMS/PTS control systems",
+        "Programming languages for industrial control systems (e.g., PLC programming)",
+        "Specialized hardware troubleshooting for control systems",
+        "Cybersecurity best practices for operational technology"
+      ],
+      "recommendations": [
+        "Highlight his Electronics Engineering degree and any relevant coursework or projects.",
+        "Emphasize his problem-solving skills in a technical and operational context.",
+        "Express strong interest in learning and mastering the specific control systems mentioned (BMS, PTS)."
+      ]
+    },
+    {
+      "job_id": "4d85355b71e7",
+      "title": "SALES   UNIT MANAGER",
+      "company": "Metlife- Shmesani Agency",
+      "location": "Amman, Jordan",
+      "score": 0.8,
+      "explanation": "Khaled's experience as an Operations Manager and Project Lead demonstrates strong leadership, team management, and problem-solving abilities, which are highly transferable to a Sales Unit Manager role. His communication and teamwork skills are also crucial for managing a sales team, and the sector and location are a match.",
+      "missing_skills": [
+        "Direct sales experience and techniques",
+        "Sales strategy development and execution",
+        "Market analysis and competitive intelligence",
+        "Proficiency in CRM software",
+        "Specific knowledge of insurance products"
+      ],
+      "recommendations": [
+        "Frame his operations and project leadership experience in terms of driving results and managing teams.",
+        "Highlight his communication and problem-solving skills as assets for client interaction and team motivation.",
+        "Express enthusiasm for a career pivot into sales management and a willingness to learn the industry."
+      ]
+    },
+    {
+      "job_id": "e17435514ee8",
+      "title": "Finance Officer",
+      "company": "The Johanniter International Assistance",
+      "location": "Amman, Jordan",
+      "score": 0.75,
+      "explanation": "While Khaled's primary experience is in operations, his background in the business_finance sector and his 'Project Engineer at Arab Bank' role suggest some exposure to financial processes. His mid-level seniority, Amman location, and strong soft skills (communication, problem-solving) are also valuable for a Finance Officer position.",
+      "missing_skills": [
+        "Specific accounting principles (e.g., GAAP, IFRS)",
+        "Financial reporting and analysis software (e.g., SAP, Oracle Financials)",
+        "Budget management specific to finance departments",
+        "Auditing procedures and compliance",
+        "Grant management for international organizations"
+      ],
+      "recommendations": [
+        "Emphasize any experience with budget oversight, cost control, or financial process improvement from his operations roles.",
+        "Highlight his analytical and problem-solving skills as transferable to financial analysis.",
+        "Consider taking a short course in basic accounting or financial management to bridge the knowledge gap."
+      ]
+    }
+  ]
+}

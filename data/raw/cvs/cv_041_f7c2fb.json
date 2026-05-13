@@ -1,0 +1,57 @@
+{
+  "id": "cv_041_f7c2fb",
+  "personal_info": {
+    "name": "Mohammad Toukan",
+    "email": "mohammad.toukan@gmail.com",
+    "phone": "+962 79 355 2988",
+    "location": "Karak, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Mutah University",
+      "graduation_year": 2018
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Optimiza",
+      "duration": "5 years",
+      "level": "entry"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "Skilled in cash handling",
+      "loan operations",
+      "financial reporting",
+      "analysis"
+    ],
+    "soft_skills": [
+      "and risk identification. Proficient in MS Excel and MS Office; adept at business negotiation",
+      "communication",
+      "and team leadership. Multilingual (Spanish). Experienced with Salesforce",
+      "TapScan"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "entry",
+  "source": "careercorpus_adapted"
+}

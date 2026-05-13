@@ -1,0 +1,105 @@
+{
+  "from_cache": false,
+  "cv_id": "cv_017_3ed4d7",
+  "results": [
+    {
+      "job_id": "synthetic_business_finance_mid_009",
+      "title": "Project Manager — Business Operations",
+      "company": "Deloitte Jordan",
+      "location": "Aqaba, Jordan",
+      "score": 0.95,
+      "explanation": "Nabil is an excellent fit due to his 1 year of Project Manager experience at Umniah, aligning perfectly with the role's title and mid-level seniority. His location in Aqaba is also a direct match, and his SAFe - Agile Craft skills are highly relevant for project management in business operations. His Bachelor in Commerce further supports the business operations context.",
+      "missing_skills": [
+        "Specific industry knowledge (e.g., finance, consulting)",
+        "Advanced data analysis for operational insights",
+        "Experience with specific ERP/CRM systems",
+        "Deloitte-specific methodologies"
+      ],
+      "recommendations": [
+        "Tailor CV to highlight project management achievements and quantifiable results from Umniah.",
+        "Research Deloitte's specific business operations projects/clients in Jordan to show informed interest.",
+        "Emphasize transferable skills from his Bachelor in Commerce for business context."
+      ]
+    },
+    {
+      "job_id": "manual_umniah_001",
+      "title": ".NET Developer / Project Lead — Digital Channels",
+      "company": "Umniah",
+      "location": "Amman, Jordan",
+      "score": 0.8,
+      "explanation": "Nabil's previous 1-year Project Manager experience at Umniah is a significant advantage, demonstrating company familiarity and relevant leadership skills for the 'Project Lead' aspect. His mid-level seniority also aligns well, and his existing programming skills (Python, VB) show a technical aptitude for the 'Developer' part.",
+      "missing_skills": [
+        ".NET framework",
+        "C#",
+        "ASP.NET",
+        "Specific digital channel technologies",
+        "Full-stack development experience"
+      ],
+      "recommendations": [
+        "Highlight project management successes at Umniah, especially those involving digital initiatives.",
+        "Express strong interest in transitioning or expanding into a more technical lead role, emphasizing quick learning ability for .NET.",
+        "Consider a short online course or personal project in .NET to demonstrate initiative."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_mid_001",
+      "title": "Senior Software Engineer",
+      "company": "Aramex",
+      "location": "Amman, Jordan",
+      "score": 0.65,
+      "explanation": "Nabil's mid-level seniority and technical skills (Python, Visual Basic, Selenium) provide a foundation for a software engineering role. While his primary experience is as a Project Manager, his understanding of project lifecycles and team coordination could be valuable in a senior technical capacity.",
+      "missing_skills": [
+        "Advanced software architecture",
+        "Extensive hands-on coding experience in relevant languages (e.g., Java, C++)",
+        "Experience with large-scale system design",
+        "Cloud platform experience (e.g., AWS, Azure)",
+        "DevOps practices"
+      ],
+      "recommendations": [
+        "Showcase personal projects or contributions that demonstrate strong coding abilities in Python or other relevant languages.",
+        "Emphasize how his Project Management experience has given him insight into software development best practices and team leadership.",
+        "Prepare to discuss technical challenges and solutions in a coding interview setting."
+      ]
+    },
+    {
+      "job_id": "manual_tamatem_001",
+      "title": "Software Engineer — Payments Platform",
+      "company": "Tamatem",
+      "location": "Amman, Jordan",
+      "score": 0.6,
+      "explanation": "Nabil's mid-level seniority and existing programming skills, particularly Python, are relevant for a Software Engineer role, especially in a platform context where project management understanding is beneficial. His experience with RALLY/IBM TD Platform and SAFe - Agile Craft indicates familiarity with structured development environments.",
+      "missing_skills": [
+        "Experience with payments specific technologies/APIs",
+        "Database management (SQL/NoSQL)",
+        "Full-stack development (frontend/backend frameworks)",
+        "Security best practices for financial platforms",
+        "Cloud infrastructure knowledge"
+      ],
+      "recommendations": [
+        "Highlight any projects or academic work involving financial systems or secure data handling.",
+        "Research Tamatem's tech stack and mention willingness to learn specific technologies used for their payments platform.",
+        "Frame his Project Manager experience as providing a holistic view of software delivery and quality."
+      ]
+    },
+    {
+      "job_id": "synthetic_tech_junior_009",
+      "title": "Junior DevOps Engineer",
+      "company": "Umniah",
+      "location": "Amman, Jordan",
+      "score": 0.55,
+      "explanation": "Nabil's previous employment at Umniah provides a strong company culture fit, and his Python skills are highly relevant for DevOps automation and scripting. While the role is junior and his experience is mid-level PM, his project coordination abilities could be an asset in managing CI/CD pipelines.",
+      "missing_skills": [
+        "Cloud platforms (AWS, Azure, GCP)",
+        "CI/CD tools (Jenkins, GitLab CI)",
+        "Containerization (Docker, Kubernetes)",
+        "Infrastructure as Code (Terraform, Ansible)",
+        "Linux administration"
+      ],
+      "recommendations": [
+        "Emphasize his Python skills and any experience with automation or scripting in his PM role.",
+        "Express a clear interest in transitioning into DevOps and highlight the value of his PM background for process improvement.",
+        "Start learning and experimenting with basic DevOps tools and concepts, perhaps through online courses or personal projects."
+      ]
+    }
+  ]
+}

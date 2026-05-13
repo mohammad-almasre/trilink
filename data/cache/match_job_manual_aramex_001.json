@@ -1,0 +1,46 @@
+{
+  "from_cache": false,
+  "job_id": "manual_aramex_001",
+  "results": [
+    {
+      "cv_id": "cv_025_4cad85",
+      "name": "Dina Al-Omari",
+      "sector": "business_finance",
+      "seniority_level": "mid",
+      "score": 0.9,
+      "explanation": "Dina is an excellent fit, holding a \"Senior Business Analyst\" title in the \"business_finance\" sector with 3 years of relevant experience. Her explicit mention of \"RPA\" aligns directly with the job's requirement for familiarity with automation tools. She possesses strong foundational BA skills and a relevant Computer Engineering degree."
+    },
+    {
+      "cv_id": "cv_044_759a12",
+      "name": "Khaled Ababneh",
+      "sector": "business_finance",
+      "seniority_level": "entry",
+      "score": 0.85,
+      "explanation": "Despite the \"Banking Specialist\" title, Khaled is a strong candidate due to his 4 years of experience and crucial skill mentions. He explicitly lists \"SAP\" and \"Six Sigma exposure,\" directly addressing requirements for enterprise systems and business process improvement. His strong analytical and communication skills further enhance his suitability for this finance-tech liaison role."
+    },
+    {
+      "cv_id": "cv_037_5ad7ed",
+      "name": "Rana Al-Rahahleh",
+      "sector": "tech",
+      "seniority_level": "mid",
+      "score": 0.8,
+      "explanation": "Rana's profile is highly relevant, combining a Project Manager role in the tech sector at a bank with an impressive educational background (Economics + MBA in Information Technology). This blend perfectly suits a role focused on digital and technology planning in finance. Her project management experience aligns with supporting the project lifecycle and coordination responsibilities."
+    },
+    {
+      "cv_id": "cv_017_3ed4d7",
+      "name": "Nabil Awamleh",
+      "sector": "tech",
+      "seniority_level": "mid",
+      "score": 0.75,
+      "explanation": "Nabil, a Project Manager in the tech sector, demonstrates relevant experience in project lifecycle support and coordination. His \"SAFe - Agile Craft\" skill is valuable for SDLC projects, and his Bachelor in Commerce provides a foundational understanding of finance. He is well-suited for the liaison and initiative coordination aspects of the role."
+    },
+    {
+      "cv_id": "cv_031_3121c9",
+      "name": "Anas Nsour",
+      "sector": "business_finance",
+      "seniority_level": "junior",
+      "score": 0.7,
+      "explanation": "Anas is a direct Business Analyst with 2 years of experience, meeting the minimum experience requirement for the role. While listed as \"junior\" and lacking specific technical mentions like SAP or RPA, his core BA experience and relevant Computer Science degree make him a foundational fit for the role's responsibilities."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "cv_019_0c2fee",
+  "personal_info": {
+    "name": "Dana Nsour",
+    "email": "dana.nsour@yahoo.com",
+    "phone": "+962 78 355 2235",
+    "location": "Zarqa, Jordan"
+  },
+  "education": [
+    {
+      "degree": "B.E",
+      "field": "Information Technology",
+      "institution": "Mutah University",
+      "graduation_year": 2019
+    },
+    {
+      "degree": "Higher Secondary",
+      "field": "",
+      "institution": "University of Jordan",
+      "graduation_year": 2018
+    }
+  ],
+  "experience": [
+    {
+      "title": "Java Developer",
+      "company": "Orange Jordan",
+      "duration": "1 year",
+      "level": ""
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Java"
+    ],
+    "frameworks": [
+      "Spring",
+      "Hibernate"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "fluent"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}

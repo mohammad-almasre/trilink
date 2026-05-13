@@ -1,0 +1,66 @@
+{
+  "id": "cv_025_4cad85",
+  "personal_info": {
+    "name": "Dina Al-Omari",
+    "email": "dina.alomari@outlook.com",
+    "phone": "+962 77 618 5345",
+    "location": "Irbid, Jordan"
+  },
+  "education": [
+    {
+      "degree": "Bachelor",
+      "field": "Computer Engineering",
+      "institution": "German Jordanian University",
+      "graduation_year": 2023
+    },
+    {
+      "degree": "Diploma",
+      "field": "Computer Engineering",
+      "institution": "Jordan University of Science and Technology",
+      "graduation_year": 2021
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Business Analyst - RPA",
+      "company": "Umniah",
+      "duration": "1 year",
+      "level": "senior"
+    },
+    {
+      "title": "Business Analyst",
+      "company": "Jordan Ahli Bank",
+      "duration": "1 year",
+      "level": "mid"
+    },
+    {
+      "title": "Business Analyst",
+      "company": "Estarta Solutions",
+      "duration": "1 year",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [],
+    "frameworks": [],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "mid",
+  "source": "hehhe89_adapted"
+}

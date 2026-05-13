@@ -1,0 +1,52 @@
+{
+  "id": "cv_048_710782",
+  "personal_info": {
+    "name": "Yousef Ababneh",
+    "email": "yousef.ababneh@gmail.com",
+    "phone": "+962 78 434 6529",
+    "location": "Madaba, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Amman Arab University",
+      "graduation_year": 2022
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Arab Bank",
+      "duration": "4 years",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "FDCPA/FCRA/bankruptcy & GSE guidelines; audit & QC; complaint resolution; MS Office/Oracle; systems incl. MSP/LPS. Built EMS Audit Guide & QC process; consistent “Exceeds” ratings."
+    ],
+    "soft_skills": [
+      "Communication",
+      "Teamwork"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "entry",
+  "source": "careercorpus_adapted"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "cv_032_f0fdd4",
+  "personal_info": {
+    "name": "Reem Qasem",
+    "email": "reem.qasem@yahoo.com",
+    "phone": "+962 78 940 4728",
+    "location": "Karak, Jordan"
+  },
+  "education": [
+    {
+      "degree": "B.E",
+      "field": "Electronics",
+      "institution": "Princess Sumaya University for Technology",
+      "graduation_year": 2018
+    }
+  ],
+  "experience": [
+    {
+      "title": "Operations Manager",
+      "company": "Royal Jordanian",
+      "duration": "1 year",
+      "level": "senior"
+    },
+    {
+      "title": "Project Lead",
+      "company": "Tamatem Games",
+      "duration": "1 year",
+      "level": "mid-senior"
+    },
+    {
+      "title": "Project Engineer",
+      "company": "Capital Bank",
+      "duration": "1 year",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [],
+    "frameworks": [],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "mid",
+  "source": "hehhe89_adapted"
+}

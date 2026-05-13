@@ -1,0 +1,27 @@
+# secrets
+.env
+.streamlit/secrets.toml
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# databases
+*.db
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
+
+# HuggingFace model cache (if downloaded locally)
+models/
+.cache/

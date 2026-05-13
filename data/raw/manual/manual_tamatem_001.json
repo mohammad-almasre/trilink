@@ -1,0 +1,16 @@
+{
+  "id": "manual_tamatem_001",
+  "source": "manual_collection",
+  "url": "",
+  "title": "Software Engineer — Payments Platform",
+  "company": "Tamatem",
+  "location": "Amman, Jordan",
+  "date_posted": "2026-05-07",
+  "ref_number": "",
+  "career_level": "Mid Career",
+  "years_experience": "3+",
+  "degree": "Bachelor's in Computer Science or related field",
+  "industry": "Information Technology / Gaming / Fintech",
+  "description": "As a Software Engineer at Tamatem, you will be responsible for designing, implementing, and maintaining new and existing features on a highly scalable payments platform.\n\nResponsibilities:\n- Design, develop, modify, and support full-stack software features and reusable libraries\n- Create, maintain, and improve system design components\n- Own software integrations with third-party service providers\n- Perform root cause analysis for complex software problems\n- Create technical documentation\n- Task planning, estimation, and scheduling\n- Work with cross-functional teams and comply with engineering team standards\n- Contribute to and help shape the technical roadmap for the payment platform\n- Develop and maintain backend functionality powering the client dashboard\n- Monitor system performance and assist in improving payment success and reliability\n- Work cross-functionally with product, QA, and operations teams\n\nRequired Skills:\n- 3+ years of hands-on experience with Python, Java, or C++\n- 2+ years of experience developing features using Angular, ReactJS, or NextJS\n- Experience with JavaScript or TypeScript\n- Experience with Django Framework and Django REST API Framework\n- Deep understanding of System Designs, SOLID principles, and Design Patterns\n- Experience building APIs\n- Deep understanding of version control systems (Git) and platforms\n- Experience with RDBMS (MySQL, PostgreSQL)\n- Familiarity with Scrum/Agile methodologies\n\nPreferred:\n- Python 3.10+, containerization (Docker), CSS frameworks (Bootstrap, Tailwind)\n- Writing unit and functional tests\n- Previous experience with payment systems, PSP, or Fintech platforms\n- Familiarity with payment concepts: authorization, capture, refunds, webhooks, settlement",
+  "scraped_at": "2026-05-08T00:12:28"
+}

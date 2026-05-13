@@ -1,0 +1,46 @@
+{
+  "from_cache": false,
+  "job_id": "synthetic_tech_entry_001",
+  "results": [
+    {
+      "cv_id": "cv_038_2cd69f",
+      "name": "Tariq Obeidat",
+      "sector": "tech",
+      "seniority_level": "entry",
+      "score": 0.95,
+      "explanation": "This candidate possesses strong Java skills and, critically, experience with Ionic 3, a mobile technology framework, directly aligning with the job's emphasis on mobile technology. Their entry-level experience as a Java Developer makes them an excellent fit for this junior role within the infrastructure team."
+    },
+    {
+      "cv_id": "cv_027_5a935f",
+      "name": "Nabil Obeidat",
+      "sector": "tech",
+      "seniority_level": "entry",
+      "score": 0.93,
+      "explanation": "Similar to Tariq Obeidat, Nabil demonstrates strong Java development skills and valuable experience with Ionic 3, which is highly relevant to the role's focus on mobile technology. Their entry-level background makes them a suitable candidate eager to grow within a supportive professional environment."
+    },
+    {
+      "cv_id": "cv_034_ce5a93",
+      "name": "Ahmad Nsour",
+      "sector": "tech",
+      "seniority_level": "entry",
+      "score": 0.9,
+      "explanation": "As a recent 2024 graduate, Ahmad's DevOps Engineer experience is directly relevant to an infrastructure team, indicating familiarity with critical systems. Their strong command of Java, JavaEE, and JavaScript provides a solid technical foundation for a Junior Software Developer role."
+    },
+    {
+      "cv_id": "cv_020_e9be84",
+      "name": "Tariq Awamleh",
+      "sector": "tech",
+      "seniority_level": "entry",
+      "score": 0.88,
+      "explanation": "Tariq brings a highly diverse and modern skill set including Python, JavaScript, Java, and React, which are all valuable for software development, including mobile-related projects. His entry-level intern experience aligns well with the job's seniority requirements and emphasis on eager learners."
+    },
+    {
+      "cv_id": "cv_014_73f19e",
+      "name": "Sami Awamleh",
+      "sector": "tech",
+      "seniority_level": "junior",
+      "score": 0.87,
+      "explanation": "A recent 2021 graduate, Sami offers a versatile programming background with Python, C, C++, and Java. This broad skill set makes him a highly adaptable and promising candidate for a junior software developer position focused on learning and contributing to Aramex's strategic vision."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "cv_050_b4a8a4",
+  "personal_info": {
+    "name": "Mahmoud Al-Rahahleh",
+    "email": "mahmoud.alrahahleh@gmail.com",
+    "phone": "+962 78 785 2874",
+    "location": "Aqaba, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BSc",
+      "field": "Banking & Finance",
+      "institution": "Applied Science Private University",
+      "graduation_year": 2019
+    }
+  ],
+  "experience": [
+    {
+      "title": "Banking Specialist",
+      "company": "Optimiza",
+      "duration": "3 years",
+      "level": "entry"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "MS Excel",
+      "MS Office"
+    ],
+    "frameworks": [],
+    "tools": [
+      "DCF/LBO modeling",
+      "comps",
+      "due diligence",
+      "market research"
+    ],
+    "soft_skills": [
+      "investor decks; MS Office; public speaking; Spanish (proficient). Led philanthropy (1",
+      "000+ hrs; $7.5k+ raised)."
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "business_finance",
+  "seniority_level": "junior",
+  "source": "careercorpus_adapted"
+}

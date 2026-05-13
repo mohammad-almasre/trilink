@@ -1,0 +1,61 @@
+{
+  "id": "cv_038_2cd69f",
+  "personal_info": {
+    "name": "Tariq Obeidat",
+    "email": "tariq.obeidat@yahoo.com",
+    "phone": "+962 78 791 4501",
+    "location": "Karak, Jordan"
+  },
+  "education": [
+    {
+      "degree": "BE",
+      "field": "Computer Engineering",
+      "institution": "Philadelphia University",
+      "graduation_year": 2025
+    },
+    {
+      "degree": "Diploma",
+      "field": "Computer Technology",
+      "institution": "Amman Arab University",
+      "graduation_year": 2020
+    }
+  ],
+  "experience": [
+    {
+      "title": "Java Developer",
+      "company": "Orange Jordan",
+      "duration": "1 year",
+      "level": "mid"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Java",
+      "J2EE"
+    ],
+    "frameworks": [
+      "Spring MVC",
+      "Ionic 3",
+      "AngularJS"
+    ],
+    "tools": [],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "advanced"
+    }
+  ],
+  "sector": "tech",
+  "seniority_level": "entry",
+  "source": "hehhe89_adapted"
+}
